@@ -26,7 +26,7 @@ Pour compléter les analyses, j'ai rejoué trois crises réelles (2008, Covid, 2
 ## Résultats
 
 | Répartition	| Gain moyen par an	| Pire baisse observée	|	Perte possible une année sur 200*	| Pire perte réelle sur un an*	|
-|---|---|---|---|---|
+|--|--|--|--|--|
 | A : équilibrée	|	9,4 %	|	-23,6 %	|	209 €	|	188 €	|
 | B : 50 % d'obligations	|	7,6 %	|	-19,5 %	|	186 €	|	119 €	|
 | C : 70 % d'actions	|	11,1 %	|	-36,8 %	|	262 €	|	306 €	|
@@ -42,7 +42,7 @@ La simulation des 100 000 années possibles est fiable pour les répartitions é
 Enfin, le dollar joue un double rôle. En temps normal, ses variations ajoutent du risque : la perte possible une année sur 200 passe de 168 € à 209 € pour A quand on la mesure en euros. Mais pendant les crises, il protège, car il monte quand les marchés baissent : en 2008, A perd 17 % en euros contre 25 % sans effet de change, et en 2022, 7 % contre 18 %.
 
 | Crise	| Perte de A en euros	| Perte de A en dollars (américains et canadiens) |
-|---|---|---|
+|--|--|--|
 | Crise financière (sept. 2008 - mars 2009) |	-17 % |	-25 % |
 | Hausse des taux (janv. - oct. 2022) |	-7 % |	-18 % |
 
