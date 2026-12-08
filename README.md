@@ -30,7 +30,7 @@ Pour compléter les analyses, j'ai rejoué trois crises réelles (2008, Covid, 2
 | A : équilibrée	|	9,4 %	|	-23,6 %	|	209 €	|	188 €	|
 | B : 50 % d'obligations	|	7,6 %	|	-19,5 %	|	186 €	|	119 €	|
 | C : 70 % d'actions	|	11,1 %	|	-36,8 %	|	262 €	|	306 €	|
-* pour 100 € investis
+~ pour 1000 € investis
 
 La diversification du portefeuille réduit fortement le risque parce qu'un portefeuille varie environ deux fois moins qu'un actif pris seul. Plus la part d'actions augmente (portefeuille C), plus le gain moyen est élevé, mais plus les pertes possibles le sont aussi. Pour 1 000 € investis, la perte à prévoir une année sur 200 va de 186 € pour la répartition prudente B à 262 € pour la répartition dynamique C.
 
