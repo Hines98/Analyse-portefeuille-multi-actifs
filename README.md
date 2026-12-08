@@ -63,6 +63,6 @@ Enfin, l'assureur pourrait se protéger entièrement contre les variations du do
 - Visualisation (Matplotlib, Seaborn, Plotly)
 - Tableau de bord interactif Streamlit
 
-## [Accédez au dashboard streamlit] (https://analyse-portefeuille-multi-actifs-44wwfbuqj27sn5wvp8lvx2.streamlit.app/)
+#### [Accédez au dashboard streamlit](https://analyse-portefeuille-multi-actifs-44wwfbuqj27sn5wvp8lvx2.streamlit.app/)
 
 
